@@ -1,6 +1,5 @@
-<img src="./assets/nitin-sukthe.mp4" alt="Nitin Sukthe" width="100%" />
+<img src="./assets/nitin-sukthe.webp" alt="Nitin Sukthe" width="100%" />
 
-### Four AI agents scored 100%. Then I made their tools lie.
 
 **I build AI agents for phone calls, [WhatsApp](https://github.com/NitinSukthe-G/aiagentconvo), and document search.** My work ranges from [fine-tuning Qwen2.5-1.5B with 4-bit QLoRA](https://github.com/NitinSukthe-G/humanizeai) in PyTorch to running FastAPI services in production.
 
