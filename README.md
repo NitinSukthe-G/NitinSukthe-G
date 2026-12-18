@@ -1,4 +1,4 @@
-<img src="./assets/nitin-sukthe.webp" alt="Nitin Sukthe" width="100%" />
+<img src="./assets/nitin-sukthe.mp4" alt="Nitin Sukthe" width="100%" />
 
 ### Four AI agents scored 100%. Then I made their tools lie.
 
