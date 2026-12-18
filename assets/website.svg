@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="30" viewBox="0 0 87 30" role="img" aria-label="Website">
+  <title>Website</title>
+  <rect x=".5" y=".5" width="86" height="29" rx="6.5" fill="#090a0c" stroke="#464a51"/>
+  <g fill="none" stroke="#f5f7fa" stroke-width="1.32">
+    <circle cx="16" cy="15" r="7.05"/>
+    <ellipse cx="16" cy="15" rx="3.05" ry="7.05"/>
+    <path d="M8.95 15h14.1"/>
+  </g>
+  <text x="29" y="19.35" fill="#f5f7fa" font-family="Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600">Website</text>
+</svg>
