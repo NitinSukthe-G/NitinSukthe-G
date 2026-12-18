@@ -15,4 +15,8 @@ I also **build security tools**. My **[Windows process monitor](https://github.c
 
 I’m especially interested in **bringing AI into cybersecurity** and **securing AI itself**. I’d love to compare notes on using AI to spot threats in logs or protecting agents from prompt injection.
 
-  [![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/nitinsukthe/)&nbsp; [![Email](./assets/email.svg)](mailto:sukthenitin@gmail.com)&nbsp; [![Website](./assets/website.svg)](https://nitinsatom.vercel.app/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/nitinsukthe/"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:sukthenitin@gmail.com"><img src="./assets/email.svg" alt="Email" /></a>&nbsp;
+  <a href="https://nitinsatom.vercel.app/"><img src="./assets/website.svg" alt="Website" /></a>
+</p>
